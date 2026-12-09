@@ -357,7 +357,7 @@ Estas decisiones son propuestas iniciales. Deben convertirse en ADRs formales y 
 
 | Fase | Estado | Evidencia requerida |
 |---|---|---|
-| 0 — Preparación | Pendiente | repositorio, ADRs y prerrequisitos |
+| 0 — Preparación | Completada | repositorio, ADRs, prerrequisitos y protección de `main` |
 | 1 — Standard v0.1.0 | Pendiente | artefactos, contratos y validación |
 | 2 — Agent Registry | Pendiente | spec, código, pruebas y revisión |
 | 3 — Agent Studio mínimo | Pendiente | runtime supervisable y gates |
