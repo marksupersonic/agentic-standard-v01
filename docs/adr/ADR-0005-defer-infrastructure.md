@@ -2,7 +2,7 @@
 
 - Estado: Aceptado
 - Fecha: 2026-12-09
-- Aprobado por: usuario responsable del proyecto
+- Aprobado por: Mark
 
 ## Decisión
 
