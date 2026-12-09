@@ -1,0 +1,12 @@
+name: bugfix
+version: 0.1.0
+steps:
+  - reproduce
+  - scope-and-acceptance
+  - implementation
+  - regression-tests
+  - review
+  - human-merge-approval
+limits:
+  max_correction_iterations: 3
+  production_access: false

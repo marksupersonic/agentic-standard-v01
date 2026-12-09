@@ -1,0 +1,14 @@
+name: feature
+version: 0.1.0
+steps:
+  - specification
+  - architecture-plan
+  - task-breakdown
+  - human-approval
+  - implementation
+  - qa
+  - review
+  - human-merge-approval
+limits:
+  max_correction_iterations: 3
+  production_access: false

@@ -1,0 +1,12 @@
+name: refactoring
+version: 0.1.0
+steps:
+  - baseline-tests
+  - architecture-plan
+  - implementation
+  - regression-tests
+  - architecture-review
+  - human-merge-approval
+limits:
+  max_correction_iterations: 3
+  behavior-change_without_spec: false
