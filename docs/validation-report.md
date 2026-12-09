@@ -23,7 +23,7 @@
 | Repositorio Git inicial | PASS | Commit `f148783` en `main` |
 | README y AGENTS | PASS | Archivos presentes y enlazados |
 | Constitución | PASS | `.specify/memory/constitution.md` |
-| ADRs iniciales | PASS | Cinco propuestas en `docs/adr/` |
+| ADRs iniciales | PASS | Cinco ADRs aceptados en `docs/adr/` |
 | Convenciones | PASS | `docs/conventions.md` |
 | Prerrequisitos | PASS | `docs/tool-versions.md` |
 | Revisión/protección de `main` | PENDING | Debe configurarse y aprobarse en GitHub |

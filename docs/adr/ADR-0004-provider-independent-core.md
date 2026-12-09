@@ -1,7 +1,8 @@
 # ADR-0004: Núcleo independiente del proveedor de IA
 
-- Estado: Propuesto
+- Estado: Aceptado
 - Fecha: 2026-12-09
+- Aprobado por: usuario responsable del proyecto
 
 ## Decisión
 

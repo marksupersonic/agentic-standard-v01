@@ -1,7 +1,8 @@
 # ADR-0003: Git y Markdown como fuente de verdad
 
-- Estado: Propuesto
+- Estado: Aceptado
 - Fecha: 2026-12-09
+- Aprobado por: usuario responsable del proyecto
 
 ## Decisión
 

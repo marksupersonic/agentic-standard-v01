@@ -1,7 +1,8 @@
 # ADR-0002: Cinco agentes iniciales
 
-- Estado: Propuesto
+- Estado: Aceptado
 - Fecha: 2026-12-09
+- Aprobado por: usuario responsable del proyecto
 
 ## Decisión
 
