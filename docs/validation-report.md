@@ -14,7 +14,7 @@
 | Workflows | PASS | `feature.yaml`, `bugfix.yaml`, `refactoring.yaml` |
 | Plantillas | PASS | Especificación, plan, tareas, ADR y validación |
 | Prerrequisitos de herramientas | PASS | Versiones registradas; `specify check` correcto en `docs/tool-versions.md` |
-| Revisión humana | PENDING | Requiere aprobación del responsable |
+| Revisión humana | PASS | ADRs aprobados por Mark y política de revisión aplicada |
 
 ## Fase 0 — preparación
 
@@ -26,8 +26,8 @@
 | ADRs iniciales | PASS | Cinco ADRs aceptados en `docs/adr/` |
 | Convenciones | PASS | `docs/conventions.md` |
 | Prerrequisitos | PASS | `docs/tool-versions.md` |
-| Revisión/protección de `main` | PENDING | Debe configurarse y aprobarse en GitHub |
+| Revisión/protección de `main` | PASS | PR, aprobación humana, conversación resuelta y bloqueo de force-push configurados |
 
 ## Resultado
 
-La estructura documental de Fase 1 está creada. La fase no debe marcarse como completada hasta registrar versiones reales, ejecutar una validación reproducible y obtener aprobación humana.
+La estructura documental de Fase 1 está creada, pero la fase no debe marcarse como completada hasta ejecutar una validación reproducible del estándar y obtener aprobación humana.
