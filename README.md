@@ -13,6 +13,8 @@ Versión documental inicial `0.1.0-draft`. El runtime y el producto LAANI Agent 
 3. Para una feature, usa las plantillas de [`templates/`](templates/).
 4. Ejecuta la lista de validación en [`docs/validation-report.md`](docs/validation-report.md).
 
+La guía completa de incorporación está en [`docs/getting-started.md`](docs/getting-started.md), las convenciones en [`docs/conventions.md`](docs/conventions.md) y la política de revisión en [`docs/review-policy.md`](docs/review-policy.md).
+
 ## Estructura
 
 - `agents/`: contratos de los agentes del MVP.
