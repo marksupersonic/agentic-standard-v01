@@ -1,4 +1,4 @@
-# LAANI Agentic Standard Constitution v0.1.0
+# MakBot Agentic Standard Constitution v0.1.0
 
 1. **Specification First:** ninguna funcionalidad se implementa sin especificación, alcance y criterios de aceptación.
 2. **Clean Architecture:** las dependencias apuntan hacia el dominio; el dominio no depende de frameworks, proveedores de IA ni infraestructura.

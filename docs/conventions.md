@@ -2,7 +2,7 @@
 
 ## Nombres
 
-- Repositorio: `laani-agentic-standard`.
+- Repositorio: `makbot-agentic-standard`.
 - Documentos normativos: nombres descriptivos en `kebab-case.md`.
 - Agentes: `<role>.md` dentro de `agents/`.
 - Workflows: `<workflow>.yaml` dentro de `workflows/`.

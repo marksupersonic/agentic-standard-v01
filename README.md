@@ -1,10 +1,10 @@
-# LAANI Agentic Standard
+# MakBot Agentic Standard
 
 Estándar reutilizable para desarrollo de software asistido por agentes, con especificación primero, Clean Architecture, permisos explícitos y supervisión humana.
 
 ## Estado
 
-Versión documental inicial `0.1.0-draft`. El runtime y el producto LAANI Agent Studio están fuera de esta fase.
+Versión documental inicial `0.1.0-draft`. El runtime y el producto MakBot Agent Studio están fuera de esta fase.
 
 ## Inicio rápido
 
@@ -12,6 +12,7 @@ Versión documental inicial `0.1.0-draft`. El runtime y el producto LAANI Agent 
 2. Lee la constitución en [`.specify/memory/constitution.md`](.specify/memory/constitution.md).
 3. Para una feature, usa las plantillas de [`templates/`](templates/).
 4. Ejecuta la lista de validación en [`docs/validation-report.md`](docs/validation-report.md).
+5. Ejecuta el validador reproducible: `bash scripts/validate-standard.sh`.
 
 La guía completa de incorporación está en [`docs/getting-started.md`](docs/getting-started.md), las convenciones en [`docs/conventions.md`](docs/conventions.md) y la política de revisión en [`docs/review-policy.md`](docs/review-policy.md).
 
