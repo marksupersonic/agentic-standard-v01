@@ -1,0 +1,53 @@
+openapi: 3.0.3
+info:
+  title: MakBot Agent Studio
+  version: 0.1.0
+  description: API mínima de supervisión de proyectos y ejecuciones.
+paths:
+  /projects:
+    post:
+      operationId: createProject
+      responses:
+        '201':
+          description: Project created
+    get:
+      operationId: listProjects
+      responses:
+        '200':
+          description: Projects
+  /executions:
+    post:
+      operationId: requestExecution
+      responses:
+        '201':
+          description: Execution requested
+        '400':
+          description: Invalid request
+  /executions/{executionId}:
+    get:
+      operationId: getExecution
+      parameters:
+        - name: executionId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Execution state and evidence summary
+        '404':
+          description: Execution not found
+  /executions/{executionId}/approval:
+    post:
+      operationId: decideApproval
+      responses:
+        '204':
+          description: Approval recorded
+        '409':
+          description: Approval not allowed
+  /executions/{executionId}/cancel:
+    post:
+      operationId: cancelExecution
+      responses:
+        '204':
+          description: Execution cancelled
