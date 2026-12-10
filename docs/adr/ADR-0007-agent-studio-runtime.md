@@ -1,14 +1,14 @@
 # ADR-0007: Límites iniciales del runtime de Agent Studio
 
-- Estado: Propuesto
+- Estado: Aceptado
 - Fecha: 2026-12-10
-- Aprobador requerido: Mark
+- Aprobado por: Mark
 
 ## Contexto
 
 MakBot Agent Studio necesita coordinar ejecuciones sin permitir auto-aprobación, acceso productivo ni escape del workspace. La spec deja cuatro preguntas abiertas que deben resolverse antes de implementar.
 
-## Decisión propuesta
+## Decisión
 
 - La aprobación identifica a una persona mediante un `actorId` proporcionado por el host autenticado; el runtime no acepta al agente como aprobador.
 - El primer `IAgentRunner` será un proceso local aislado detrás de una allowlist; la integración con proveedores queda fuera del primer corte.
@@ -18,7 +18,3 @@ MakBot Agent Studio necesita coordinar ejecuciones sin permitir auto-aprobación
 ## Consecuencias
 
 La implementación inicial será secuencial, limitada a tres iteraciones por gate y sin acceso a producción. T001 debe resolver y aceptar formalmente estas decisiones antes de iniciar el runtime.
-
-## Estado de aprobación
-
-Este ADR permanece propuesto hasta la aprobación humana explícita.

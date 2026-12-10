@@ -2,8 +2,8 @@
 
 ## Especificación y dominio
 
-- [ ] T001 Aprobar `spec.md` y resolver preguntas abiertas.
-- [ ] T002 Crear ADR de runtime y modelo de ejecución.
+- [x] T001 Aprobar `spec.md` y resolver preguntas abiertas.
+- [x] T002 Crear ADR de runtime y modelo de ejecución.
 - [ ] T003 Implementar estados, transiciones y errores de dominio.
 - [ ] T004 Implementar proyectos, ejecuciones, gates, aprobaciones y evidencias.
 - [ ] T005 Añadir pruebas unitarias de dominio.

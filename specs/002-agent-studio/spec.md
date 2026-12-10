@@ -1,7 +1,7 @@
 # Especificación: MakBot Agent Studio mínimo
 
 **ID:** 002
-**Estado:** Propuesta
+**Estado:** Aprobada
 **Versión:** 0.1.0
 
 ## Problema
@@ -85,8 +85,8 @@ Las transiciones inválidas deben rechazarse como errores de dominio.
 - ¿Qué periodo de retención deben tener evidencias y logs resumidos?
 - ¿Qué mecanismo de autenticación tendrá la API de supervisión?
 
-Estas decisiones deben resolverse en T001 y documentarse en un ADR antes de implementar el runtime.
+Estas decisiones fueron resueltas y documentadas en el ADR-0007, aprobado por Mark.
 
 ## Aprobación
 
-La spec puede aprobarse como contrato preliminar; la implementación queda bloqueada hasta resolver T001 y aceptar el ADR correspondiente.
+La spec está aprobada por Mark y el ADR-0007 aceptado. La implementación puede comenzar respetando sus límites.
