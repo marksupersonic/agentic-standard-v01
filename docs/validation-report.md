@@ -14,7 +14,7 @@
 | Workflows | PASS | `feature.yaml`, `bugfix.yaml`, `refactoring.yaml` |
 | Plantillas | PASS | Especificación, plan, tareas, ADR y validación |
 | Prerrequisitos de herramientas | PASS | Versiones registradas; `specify check` correcto en `docs/tool-versions.md` |
-| Revisión humana | PASS | ADRs aprobados por Mark, PR #2 aprobado y fusionado |
+| Revisión humana | PASS | ADRs aprobados por Mark, PR #3 aprobado y fusionado |
 
 ## Fase 0 — preparación
 
@@ -30,4 +30,4 @@
 
 ## Resultado
 
-La estructura documental de Fase 1 fue validada reproduciblemente y aprobada mediante el PR #2. La fase queda cerrada como `0.1.0`.
+La estructura documental de Fase 1 fue validada reproduciblemente y aprobada mediante el PR #3. La fase queda cerrada como `0.1.0`.
