@@ -36,6 +36,8 @@ Mantener Clean Architecture y reutilizar el Agent Registry como puerto de descub
 
 `IAgentRunner` será un adaptador; el dominio no conocerá Codex, OpenAI, Anthropic ni otro proveedor.
 
+Los cambios críticos son los definidos en `spec.md`; requieren aprobación humana. El límite de corrección es de tres iteraciones por quality gate. El runner debe ejecutarse en un sandbox con allowlist de herramientas y rutas.
+
 ### Infraestructura
 
 Persistencia relacional en PostgreSQL, API ASP.NET Core y logs estructurados filtrados. La ejecución real de herramientas queda detrás de un sandbox y una allowlist.

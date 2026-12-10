@@ -1,7 +1,7 @@
 # Especificación: MakBot Agent Studio mínimo
 
-**ID:** 002  
-**Estado:** Propuesta  
+**ID:** 002
+**Estado:** Propuesta
 **Versión:** 0.1.0
 
 ## Problema
@@ -24,7 +24,7 @@ Construir un Agent Studio mínimo para crear proyectos, iniciar ejecuciones secu
 - Rechazar configuraciones con secretos.
 - Exponer una API mínima para supervisión.
 
-## Fuera de alcance
+## No alcance
 
 - Auto-merge.
 - Acceso a producción.
@@ -54,6 +54,9 @@ Las transiciones inválidas deben rechazarse como errores de dominio.
 5. La aprobación humana es obligatoria antes de integrar cambios críticos.
 6. Los logs no deben contener secretos, prompts privados ni credenciales.
 7. Cada transición produce evidencia auditable.
+8. El límite inicial es de tres iteraciones de corrección por quality gate.
+9. Un cambio crítico incluye constitución, permisos, seguridad, acceso a producción, integración de herramientas o merge.
+10. El sandbox aplica una allowlist de herramientas y rutas; la declaración documental no sustituye el enforcement.
 
 ## Criterios de aceptación
 
@@ -68,6 +71,13 @@ Las transiciones inválidas deben rechazarse como errores de dominio.
 - [ ] El runtime no permite auto-aprobación ni acceso a producción.
 - [ ] Existen pruebas de dominio, aplicación y API proporcionales.
 
+## Riesgos
+
+- Una identidad de aprobación mal validada permitiría auto-aprobación o suplantación.
+- Un runner local sin aislamiento podría modificar archivos fuera del workspace.
+- Logs o evidencias demasiado detallados podrían filtrar secretos o prompts privados.
+- La API sin autenticación fuerte podría permitir cambiar estados o aprobar ejecuciones.
+
 ## Preguntas abiertas
 
 - ¿Qué identidad o directorio representa a la persona que aprueba una ejecución?
@@ -79,4 +89,4 @@ Estas decisiones deben resolverse en T001 y documentarse en un ADR antes de impl
 
 ## Aprobación
 
-Requiere revisión y aprobación humana antes de implementar el runtime.
+La spec puede aprobarse como contrato preliminar; la implementación queda bloqueada hasta resolver T001 y aceptar el ADR correspondiente.

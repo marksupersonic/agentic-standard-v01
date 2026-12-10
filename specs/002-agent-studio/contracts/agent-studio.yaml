@@ -7,17 +7,32 @@ paths:
   /projects:
     post:
       operationId: createProject
+      security: [{ bearerAuth: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateProjectRequest'
       responses:
         '201':
           description: Project created
     get:
       operationId: listProjects
+      security: [{ bearerAuth: [] }]
       responses:
         '200':
           description: Projects
   /executions:
     post:
       operationId: requestExecution
+      security: [{ bearerAuth: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RequestExecution'
       responses:
         '201':
           description: Execution requested
@@ -26,6 +41,7 @@ paths:
   /executions/{executionId}:
     get:
       operationId: getExecution
+      security: [{ bearerAuth: [] }]
       parameters:
         - name: executionId
           in: path
@@ -40,6 +56,13 @@ paths:
   /executions/{executionId}/approval:
     post:
       operationId: decideApproval
+      security: [{ bearerAuth: [] }]
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ApprovalDecision'
       responses:
         '204':
           description: Approval recorded
@@ -48,6 +71,45 @@ paths:
   /executions/{executionId}/cancel:
     post:
       operationId: cancelExecution
+      security: [{ bearerAuth: [] }]
       responses:
         '204':
           description: Execution cancelled
+  /executions/{executionId}/evidence:
+    get:
+      operationId: listEvidence
+      security: [{ bearerAuth: [] }]
+      responses:
+        '200':
+          description: Evidence records without sensitive content
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+  schemas:
+    CreateProjectRequest:
+      type: object
+      required: [name]
+      properties:
+        name:
+          type: string
+    RequestExecution:
+      type: object
+      required: [projectId, agentId, workflowId]
+      properties:
+        projectId:
+          type: string
+        agentId:
+          type: string
+        workflowId:
+          type: string
+    ApprovalDecision:
+      type: object
+      required: [decision, actorId]
+      properties:
+        decision:
+          type: string
+          enum: [approved, rejected]
+        actorId:
+          type: string
