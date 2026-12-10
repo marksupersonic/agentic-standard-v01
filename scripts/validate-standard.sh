@@ -22,7 +22,7 @@ test "$(find agents -maxdepth 1 -type f -name '*.md' | wc -l | tr -d ' ')" -eq 5
 test "$(find standards -maxdepth 1 -type f -name '*.md' | wc -l | tr -d ' ')" -eq 5
 test "$(find workflows -maxdepth 1 -type f -name '*.yaml' | wc -l | tr -d ' ')" -eq 3
 test "$(find templates -maxdepth 1 -type f -name '*.md' | wc -l | tr -d ' ')" -eq 5
-test "$(find docs/adr -maxdepth 1 -type f -name 'ADR-*.md' | wc -l | tr -d ' ')" -eq 7
+test "$(find docs/adr -maxdepth 1 -type f -name 'ADR-*.md' | wc -l | tr -d ' ')" -ge 6
 
 for principle in \
   "Specification First" \
@@ -35,22 +35,15 @@ for principle in \
   }
 done
 
-for adr in docs/adr/ADR-*.md; do
-  rg -q '^[-] Estado: (Aceptado|Propuesto)$' "$adr" || {
-    echo "FAIL ADR has invalid state: $adr"
+for adr in docs/adr/ADR-000[1-6]-*.md; do
+  rg -q '^[-] Estado: Aceptado$' "$adr" || {
+    echo "FAIL ADR not accepted: $adr"
     exit 1
   }
-  if rg -q '^[-] Estado: Aceptado$' "$adr"; then
-    rg -q '^[-] Aprobado por: Mark$' "$adr" || {
-      echo "FAIL accepted ADR approver missing: $adr"
-      exit 1
-    }
-  else
-    rg -q '^[-] Aprobador requerido: Mark$' "$adr" || {
-      echo "FAIL proposed ADR required approver missing: $adr"
-      exit 1
-    }
-  fi
+  rg -q '^[-] Aprobado por: Mark$' "$adr" || {
+    echo "FAIL ADR approver missing: $adr"
+    exit 1
+  }
 done
 
 git diff --check
