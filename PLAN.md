@@ -359,7 +359,7 @@ Estas decisiones son propuestas iniciales. Deben convertirse en ADRs formales y 
 |---|---|---|
 | 0 — Preparación | Completada | repositorio, ADRs, prerrequisitos y protección de `main` |
 | 1 — Standard v0.1.0 | Completada | artefactos, contratos, validación y aprobación |
-| 2 — Agent Registry | Pendiente | spec, código, pruebas y revisión |
+| 2 — Agent Registry | Completada | spec, código, PostgreSQL, pruebas y revisión |
 | 3 — Agent Studio mínimo | Pendiente | runtime supervisable y gates |
 | 4 — Escalamiento | Fuera del MVP | ADR y necesidad demostrada |
 
