@@ -78,14 +78,14 @@ Las transiciones inválidas deben rechazarse como errores de dominio.
 - Logs o evidencias demasiado detallados podrían filtrar secretos o prompts privados.
 - La API sin autenticación fuerte podría permitir cambiar estados o aprobar ejecuciones.
 
-## Preguntas abiertas
+## Decisiones del ADR-0007
 
-- ¿Qué identidad o directorio representa a la persona que aprueba una ejecución?
-- ¿Cuál será el primer adaptador de `IAgentRunner` para el MVP: proceso local aislado o integración con Codex?
-- ¿Qué periodo de retención deben tener evidencias y logs resumidos?
-- ¿Qué mecanismo de autenticación tendrá la API de supervisión?
+- El host autenticado proporciona el `actorId` de la persona que aprueba la ejecución.
+- El primer `IAgentRunner` será un proceso local aislado con una allowlist.
+- La retención de evidencias y logs resumidos será configurable, con un valor inicial de 30 días.
+- La API de supervisión requiere un principal autenticado proporcionado por el host.
 
-Estas decisiones fueron resueltas y documentadas en el ADR-0007, aprobado por Mark.
+El mecanismo concreto de autenticación se decidirá antes de exponer la API fuera del entorno de desarrollo. [ADR-0007](../../docs/adr/ADR-0007-agent-studio-runtime.md)
 
 ## Aprobación
 

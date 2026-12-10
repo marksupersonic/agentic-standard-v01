@@ -2,12 +2,15 @@ openapi: 3.0.3
 info:
   title: MakBot Agent Studio
   version: 0.1.0
-  description: API mínima de supervisión de proyectos y ejecuciones.
+  description: >-
+    API mínima de supervisión de proyectos y ejecuciones. Todas las operaciones
+    requieren un principal autenticado proporcionado por el host. Según el ADR-0007,
+    el mecanismo concreto de autenticación se decidirá antes de exponer la API
+    fuera del entorno de desarrollo.
 paths:
   /projects:
     post:
       operationId: createProject
-      security: [{ bearerAuth: [] }]
       requestBody:
         required: true
         content:
@@ -19,14 +22,12 @@ paths:
           description: Project created
     get:
       operationId: listProjects
-      security: [{ bearerAuth: [] }]
       responses:
         '200':
           description: Projects
   /executions:
     post:
       operationId: requestExecution
-      security: [{ bearerAuth: [] }]
       requestBody:
         required: true
         content:
@@ -41,7 +42,6 @@ paths:
   /executions/{executionId}:
     get:
       operationId: getExecution
-      security: [{ bearerAuth: [] }]
       parameters:
         - name: executionId
           in: path
@@ -56,7 +56,6 @@ paths:
   /executions/{executionId}/approval:
     post:
       operationId: decideApproval
-      security: [{ bearerAuth: [] }]
       requestBody:
         required: true
         content:
@@ -71,22 +70,16 @@ paths:
   /executions/{executionId}/cancel:
     post:
       operationId: cancelExecution
-      security: [{ bearerAuth: [] }]
       responses:
         '204':
           description: Execution cancelled
   /executions/{executionId}/evidence:
     get:
       operationId: listEvidence
-      security: [{ bearerAuth: [] }]
       responses:
         '200':
           description: Evidence records without sensitive content
 components:
-  securitySchemes:
-    bearerAuth:
-      type: http
-      scheme: bearer
   schemas:
     CreateProjectRequest:
       type: object
