@@ -7,8 +7,11 @@ public sealed class AgentRegistryDesignTimeFactory : IDesignTimeDbContextFactory
 {
     public AgentRegistryDbContext CreateDbContext(string[] args)
     {
+        var connectionString = Environment.GetEnvironmentVariable("ConnectionStrings__AgentRegistry")
+            ?? "Host=localhost;Database=makbot_agent_registry";
+
         var options = new DbContextOptionsBuilder<AgentRegistryDbContext>()
-            .UseNpgsql("Host=localhost;Database=makbot_agent_registry")
+            .UseNpgsql(connectionString)
             .Options;
 
         return new AgentRegistryDbContext(options);
