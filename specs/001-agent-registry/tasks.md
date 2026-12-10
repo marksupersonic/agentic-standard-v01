@@ -17,7 +17,7 @@
 - [x] T007 Crear contratos HTTP y mapeos sin filtrar secretos.
 - [x] T008 Implementar persistencia y migración inicial.
 - [x] T009 Añadir pruebas de integración de persistencia y API.
-- [ ] T010 Añadir auditoría administrativa segura.
+- [x] T010 Añadir auditoría administrativa segura.
 
 ## Calidad y cierre
 
