@@ -1,10 +1,10 @@
-# LAANI Agentic Standard
+# MakBot Agentic Standard
 
 Estándar reutilizable para desarrollo de software asistido por agentes, con especificación primero, Clean Architecture, permisos explícitos y supervisión humana.
 
 ## Estado
 
-Versión documental inicial `0.1.0-draft`. El runtime y el producto LAANI Agent Studio están fuera de esta fase.
+Versión documental inicial `0.1.0-draft`. El runtime y el producto MakBot Agent Studio están fuera de esta fase.
 
 ## Inicio rápido
 

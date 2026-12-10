@@ -6,7 +6,7 @@
 
 ## Decisión
 
-Completar y validar LAANI Agentic Standard antes de iniciar Agent Studio.
+Completar y validar MakBot Agentic Standard antes de iniciar Agent Studio.
 
 ## Consecuencia
 

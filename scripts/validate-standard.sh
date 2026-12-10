@@ -47,4 +47,4 @@ for adr in docs/adr/ADR-*.md; do
 done
 
 git diff --check
-echo "PASS: LAANI Agentic Standard documentary validation"
+echo "PASS: MakBot Agentic Standard documentary validation"
