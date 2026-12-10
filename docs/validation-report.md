@@ -1,8 +1,8 @@
 # Reporte de validación del estándar
 
-**Versión:** 0.1.0-draft  
-**Fecha:** 2026-12-09  
-**Estado:** inicial
+**Versión:** 0.1.0
+**Fecha:** 2026-12-10
+**Estado:** aprobado
 
 ## Evidencia
 
@@ -14,7 +14,7 @@
 | Workflows | PASS | `feature.yaml`, `bugfix.yaml`, `refactoring.yaml` |
 | Plantillas | PASS | Especificación, plan, tareas, ADR y validación |
 | Prerrequisitos de herramientas | PASS | Versiones registradas; `specify check` correcto en `docs/tool-versions.md` |
-| Revisión humana | PASS | ADRs aprobados por Mark y política de revisión aplicada |
+| Revisión humana | PASS | ADRs aprobados por Mark, PR #2 aprobado y fusionado |
 
 ## Fase 0 — preparación
 
@@ -30,4 +30,4 @@
 
 ## Resultado
 
-La estructura documental de Fase 1 está creada, pero la fase no debe marcarse como completada hasta ejecutar una validación reproducible del estándar y obtener aprobación humana.
+La estructura documental de Fase 1 fue validada reproduciblemente y aprobada mediante el PR #2. La fase queda cerrada como `0.1.0`.
