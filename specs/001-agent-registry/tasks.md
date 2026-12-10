@@ -23,7 +23,7 @@
 
 - [x] T011 Ejecutar gates de compilación, pruebas, arquitectura y seguridad.
 - [x] T012 Completar reporte de validación por criterio de aceptación.
-- [ ] T013 Obtener revisión humana y merge.
+- [x] T013 Obtener revisión humana y merge.
 
 ## Definition of Done
 
