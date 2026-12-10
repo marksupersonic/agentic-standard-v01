@@ -21,8 +21,8 @@
 
 ## Calidad y cierre
 
-- [ ] T011 Ejecutar gates de compilación, pruebas, arquitectura y seguridad.
-- [ ] T012 Completar reporte de validación por criterio de aceptación.
+- [x] T011 Ejecutar gates de compilación, pruebas, arquitectura y seguridad.
+- [x] T012 Completar reporte de validación por criterio de aceptación.
 - [ ] T013 Obtener revisión humana y merge.
 
 ## Definition of Done
