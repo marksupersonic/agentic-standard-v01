@@ -9,6 +9,7 @@ var connectionString = builder.Configuration.GetConnectionString("AgentRegistry"
 
 builder.Services.AddDbContext<AgentRegistryDbContext>(options => options.UseNpgsql(connectionString));
 builder.Services.AddScoped<IAgentRepository, PostgreSqlAgentRepository>();
+builder.Services.AddSingleton<IAgentAuditSink, LoggingAgentAuditSink>();
 builder.Services.AddScoped<AgentRegistryService>();
 
 var app = builder.Build();
