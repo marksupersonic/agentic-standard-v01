@@ -7,10 +7,10 @@
 
 ## Dominio y aplicación
 
-- [ ] T003 Crear entidad `Agent` y value objects necesarios.
-- [ ] T004 Implementar reglas de validación y errores de dominio.
-- [ ] T005 Implementar casos de uso CRUD y transiciones de estado.
-- [ ] T006 Añadir pruebas unitarias de dominio y aplicación.
+- [x] T003 Crear entidad `Agent` y value objects necesarios.
+- [x] T004 Implementar reglas de validación y errores de dominio.
+- [x] T005 Implementar casos de uso CRUD y transiciones de estado.
+- [x] T006 Añadir pruebas unitarias de dominio y aplicación.
 
 ## Adaptadores e infraestructura
 
