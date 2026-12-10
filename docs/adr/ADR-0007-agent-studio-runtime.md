@@ -1,8 +1,8 @@
 # ADR-0007: Límites iniciales del runtime de Agent Studio
 
-- Estado: Propuesto
+- Estado: Aceptado
 - Fecha: 2026-12-10
-- Aprobador requerido: Mark
+- Aprobado por: Mark
 
 ## Contexto
 
