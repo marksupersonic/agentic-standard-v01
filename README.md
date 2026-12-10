@@ -4,7 +4,7 @@ Estándar reutilizable para desarrollo de software asistido por agentes, con esp
 
 ## Estado
 
-Versión documental inicial `0.1.0-draft`. El runtime y el producto MakBot Agent Studio están fuera de esta fase.
+Versión documental `0.1.0`. El runtime y el producto MakBot Agent Studio están fuera de esta fase.
 
 ## Inicio rápido
 
