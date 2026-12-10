@@ -1,7 +1,7 @@
 # Especificación: MakBot Agent Studio mínimo
 
 **ID:** 002
-**Estado:** Aprobada
+**Estado:** Propuesta
 **Versión:** 0.1.0
 
 ## Problema
@@ -78,7 +78,7 @@ Las transiciones inválidas deben rechazarse como errores de dominio.
 - Logs o evidencias demasiado detallados podrían filtrar secretos o prompts privados.
 - La API sin autenticación fuerte podría permitir cambiar estados o aprobar ejecuciones.
 
-## Decisiones del ADR-0007
+## Decisiones propuestas en el ADR-0007
 
 - El host autenticado proporciona el `actorId` de la persona que aprueba la ejecución.
 - El primer `IAgentRunner` será un proceso local aislado con una allowlist.
@@ -89,4 +89,4 @@ El mecanismo concreto de autenticación se decidirá antes de exponer la API fue
 
 ## Aprobación
 
-La spec está aprobada por Mark y el ADR-0007 aceptado. La implementación puede comenzar respetando sus límites.
+La implementación queda pendiente de la aprobación verificable de esta spec y del ADR-0007.
