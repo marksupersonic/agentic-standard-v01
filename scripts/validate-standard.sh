@@ -22,7 +22,7 @@ test "$(find agents -maxdepth 1 -type f -name '*.md' | wc -l | tr -d ' ')" -eq 5
 test "$(find standards -maxdepth 1 -type f -name '*.md' | wc -l | tr -d ' ')" -eq 5
 test "$(find workflows -maxdepth 1 -type f -name '*.yaml' | wc -l | tr -d ' ')" -eq 3
 test "$(find templates -maxdepth 1 -type f -name '*.md' | wc -l | tr -d ' ')" -eq 5
-test "$(find docs/adr -maxdepth 1 -type f -name 'ADR-*.md' | wc -l | tr -d ' ')" -eq 6
+test "$(find docs/adr -maxdepth 1 -type f -name 'ADR-*.md' | wc -l | tr -d ' ')" -eq 7
 
 for principle in \
   "Specification First" \

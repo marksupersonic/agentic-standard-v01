@@ -1,0 +1,119 @@
+openapi: 3.0.3
+info:
+  title: MakBot Agent Studio
+  version: 0.1.0
+  description: >-
+    API mínima de supervisión de proyectos y ejecuciones. Todas las operaciones
+    requieren un principal autenticado proporcionado por el host. Según el ADR-0007,
+    el mecanismo concreto de autenticación se decidirá antes de exponer la API
+    fuera del entorno de desarrollo.
+security:
+  - hostPrincipal: []
+paths:
+  /projects:
+    post:
+      operationId: createProject
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/CreateProjectRequest'
+      responses:
+        '201':
+          description: Project created
+    get:
+      operationId: listProjects
+      responses:
+        '200':
+          description: Projects
+  /executions:
+    post:
+      operationId: requestExecution
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/RequestExecution'
+      responses:
+        '201':
+          description: Execution requested
+        '400':
+          description: Invalid request
+  /executions/{executionId}:
+    get:
+      operationId: getExecution
+      parameters:
+        - name: executionId
+          in: path
+          required: true
+          schema:
+            type: string
+      responses:
+        '200':
+          description: Execution state and evidence summary
+        '404':
+          description: Execution not found
+  /executions/{executionId}/approval:
+    post:
+      operationId: decideApproval
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/ApprovalDecision'
+      responses:
+        '204':
+          description: Approval recorded
+        '409':
+          description: Approval not allowed
+  /executions/{executionId}/cancel:
+    post:
+      operationId: cancelExecution
+      responses:
+        '204':
+          description: Execution cancelled
+  /executions/{executionId}/evidence:
+    get:
+      operationId: listEvidence
+      responses:
+        '200':
+          description: Evidence records without sensitive content
+components:
+  securitySchemes:
+    hostPrincipal:
+      type: apiKey
+      in: header
+      name: Authorization
+      description: >-
+        Principal autenticado proporcionado por el host. El mecanismo concreto
+        se decidirá según el ADR-0007 antes de exponer la API fuera del entorno
+        de desarrollo.
+  schemas:
+    CreateProjectRequest:
+      type: object
+      required: [name]
+      properties:
+        name:
+          type: string
+    RequestExecution:
+      type: object
+      required: [projectId, agentId, workflowId]
+      properties:
+        projectId:
+          type: string
+        agentId:
+          type: string
+        workflowId:
+          type: string
+    ApprovalDecision:
+      type: object
+      required: [decision, actorId]
+      properties:
+        decision:
+          type: string
+          enum: [approved, rejected]
+        actorId:
+          type: string
