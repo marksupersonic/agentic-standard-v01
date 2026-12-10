@@ -7,6 +7,8 @@ info:
     requieren un principal autenticado proporcionado por el host. Según el ADR-0007,
     el mecanismo concreto de autenticación se decidirá antes de exponer la API
     fuera del entorno de desarrollo.
+security:
+  - hostPrincipal: []
 paths:
   /projects:
     post:
@@ -80,6 +82,15 @@ paths:
         '200':
           description: Evidence records without sensitive content
 components:
+  securitySchemes:
+    hostPrincipal:
+      type: apiKey
+      in: header
+      name: Authorization
+      description: >-
+        Principal autenticado proporcionado por el host. El mecanismo concreto
+        se decidirá según el ADR-0007 antes de exponer la API fuera del entorno
+        de desarrollo.
   schemas:
     CreateProjectRequest:
       type: object
