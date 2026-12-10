@@ -12,6 +12,7 @@
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
     <PackageReference Include="xunit" Version="2.9.3" />
     <PackageReference Include="xunit.runner.visualstudio" Version="3.1.5" />
+    <PackageReference Include="Xunit.SkippableFact" Version="1.5.85" />
   </ItemGroup>
 
   <ItemGroup>
@@ -20,6 +21,8 @@
 
   <ItemGroup>
     <ProjectReference Include="..\..\src\MakBot.AgentRegistry.Domain\MakBot.AgentRegistry.Domain.csproj" />
+    <ProjectReference Include="..\..\src\MakBot.AgentRegistry.Application\MakBot.AgentRegistry.Application.csproj" />
+    <ProjectReference Include="..\..\src\MakBot.AgentRegistry.Infrastructure\MakBot.AgentRegistry.Infrastructure.csproj" />
   </ItemGroup>
 
 </Project>
