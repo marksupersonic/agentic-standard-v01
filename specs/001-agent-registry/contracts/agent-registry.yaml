@@ -1,0 +1,80 @@
+openapi: 3.0.3
+info:
+  title: MakBot Agent Registry
+  version: 0.1.0
+  description: Contrato inicial para administrar definiciones de agentes.
+paths:
+  /agents:
+    get:
+      operationId: listAgents
+      summary: List agents
+      responses:
+        '200':
+          description: Agent definitions
+    post:
+      operationId: createAgent
+      summary: Create an inactive agent
+      responses:
+        '201':
+          description: Agent created
+        '409':
+          description: Duplicate identifier
+  /agents/{agentId}:
+    parameters:
+      - name: agentId
+        in: path
+        required: true
+        schema:
+          type: string
+    get:
+      operationId: getAgent
+      summary: Get an agent
+      responses:
+        '200':
+          description: Agent definition
+        '404':
+          description: Agent not found
+    patch:
+      operationId: updateAgentMetadata
+      summary: Update authorized metadata
+      responses:
+        '200':
+          description: Agent updated
+  /agents/{agentId}/activate:
+    post:
+      operationId: activateAgent
+      summary: Activate an agent
+      responses:
+        '200':
+          description: Agent activated
+  /agents/{agentId}/deactivate:
+    post:
+      operationId: deactivateAgent
+      summary: Deactivate an agent
+      responses:
+        '200':
+          description: Agent deactivated
+components:
+  schemas:
+    Agent:
+      type: object
+      required: [id, name, version, role, capabilities, permissions, status]
+      properties:
+        id:
+          type: string
+        name:
+          type: string
+        version:
+          type: string
+        role:
+          type: string
+        capabilities:
+          type: array
+          items:
+            type: string
+        permissions:
+          type: object
+          additionalProperties: false
+        status:
+          type: string
+          enum: [inactive, active]
