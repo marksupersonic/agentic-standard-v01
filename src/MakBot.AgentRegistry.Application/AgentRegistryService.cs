@@ -38,6 +38,18 @@ public sealed class AgentRegistryService(IAgentRepository repository)
     public Task<IReadOnlyCollection<Agent>> ListAsync(CancellationToken cancellationToken = default) =>
         repository.ListAsync(cancellationToken);
 
+    public async Task UpdateMetadataAsync(
+        string id,
+        string name,
+        string version,
+        string role,
+        CancellationToken cancellationToken = default)
+    {
+        var agent = await GetRequiredAsync(id, cancellationToken);
+        agent.UpdateMetadata(name, version, role);
+        await repository.SaveAsync(agent, cancellationToken);
+    }
+
     public async Task ActivateAsync(string id, CancellationToken cancellationToken = default)
     {
         var agent = await GetRequiredAsync(id, cancellationToken);
