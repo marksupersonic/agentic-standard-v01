@@ -3,6 +3,7 @@
 - Estado: Aceptado
 - Fecha: 2026-12-10
 - Aprobado por: Mark
+- Evidencia: [`docs/approvals/ADR-0007-approval.md`](../approvals/ADR-0007-approval.md)
 
 ## Contexto
 
