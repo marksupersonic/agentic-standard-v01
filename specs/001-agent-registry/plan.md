@@ -6,7 +6,7 @@
 
 ## Diseño propuesto
 
-Aplicar Clean Architecture con un dominio independiente de ASP.NET Core, EF Core, SQL Server y proveedores de IA.
+Aplicar Clean Architecture con un dominio independiente de ASP.NET Core, EF Core, PostgreSQL y proveedores de IA.
 
 ### Dominio
 
@@ -24,7 +24,7 @@ Aplicar Clean Architecture con un dominio independiente de ASP.NET Core, EF Core
 - `ActivateAgent`.
 - `DeactivateAgent`.
 
-Los casos de uso dependerán de puertos de repositorio y auditoría. No conocerán HTTP, EF Core ni SQL Server.
+Los casos de uso dependerán de puertos de repositorio y auditoría. No conocerán HTTP, EF Core ni PostgreSQL.
 
 ### Adaptadores
 
@@ -34,7 +34,7 @@ Los casos de uso dependerán de puertos de repositorio y auditoría. No conocer�
 
 ### Infraestructura
 
-- Base de datos relacional para el piloto.
+- PostgreSQL como base de datos relacional para el piloto.
 - Migración inicial revisable.
 - Configuración no sensible mediante el mecanismo del entorno.
 

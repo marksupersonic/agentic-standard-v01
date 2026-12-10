@@ -58,7 +58,7 @@ Construir un registro mínimo de agentes que permita administrar su identidad, v
 
 ## Riesgos y preguntas abiertas
 
-- Confirmar stack del piloto: .NET 10/11, ASP.NET Core, EF Core y SQL Server.
+- Confirmar stack del piloto: .NET 10/11, ASP.NET Core, EF Core y PostgreSQL.
 - Definir mecanismo de identidad y autorización administrativa.
 - Definir si las capacidades son texto libre o un catálogo versionado.
 - Definir el formato de auditoría sin almacenar datos sensibles.
