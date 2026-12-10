@@ -68,6 +68,15 @@ Las transiciones inválidas deben rechazarse como errores de dominio.
 - [ ] El runtime no permite auto-aprobación ni acceso a producción.
 - [ ] Existen pruebas de dominio, aplicación y API proporcionales.
 
+## Preguntas abiertas
+
+- ¿Qué identidad o directorio representa a la persona que aprueba una ejecución?
+- ¿Cuál será el primer adaptador de `IAgentRunner` para el MVP: proceso local aislado o integración con Codex?
+- ¿Qué periodo de retención deben tener evidencias y logs resumidos?
+- ¿Qué mecanismo de autenticación tendrá la API de supervisión?
+
+Estas decisiones deben resolverse en T001 y documentarse en un ADR antes de implementar el runtime.
+
 ## Aprobación
 
 Requiere revisión y aprobación humana antes de implementar el runtime.
