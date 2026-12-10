@@ -104,7 +104,7 @@ En el MVP los workflows serán principalmente secuenciales y deterministas. La d
 
 **Alcance funcional:** crear, consultar, actualizar, activar y desactivar agentes; mostrar nombre, versión, rol, capacidades, permisos y estado.
 
-**Stack inicial:** .NET 10, ASP.NET Core, Blazor, Radzen, EF Core, SQL Server y xUnit. Confirmar disponibilidad real de versiones antes de fijarlas en código.
+**Stack inicial:** .NET 10, ASP.NET Core, Blazor, Radzen, EF Core, PostgreSQL y xUnit. Confirmar disponibilidad real de versiones antes de fijarlas en código.
 
 **Quality Gate:** la funcionalidad se implementa desde una spec, pasa pruebas, satisface las reglas de arquitectura y tiene revisión humana.
 
@@ -120,7 +120,7 @@ En el MVP los workflows serán principalmente secuenciales y deterministas. La d
 
 ### Fase 4 — Escalamiento controlado
 
-Evaluar sólo después del MVP: Redis para working memory, SQL Server para historial, RabbitMQ para eventos, vector store para recuperación semántica, Docker para sandbox, CI/CD y cliente .NET MAUI. Cada incorporación requiere ADR, threat model, prueba de carga y criterio de operación.
+Evaluar sólo después del MVP: Redis para working memory, PostgreSQL para historial, RabbitMQ para eventos, vector store para recuperación semántica, Docker para sandbox, CI/CD y cliente .NET MAUI. Cada incorporación requiere ADR, threat model, prueba de carga y criterio de operación.
 
 ## 5. Estructura del repositorio estándar
 
