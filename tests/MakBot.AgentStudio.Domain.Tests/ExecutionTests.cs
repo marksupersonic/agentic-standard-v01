@@ -6,6 +6,15 @@ namespace MakBot.AgentStudio.Domain.Tests;
 public sealed class ExecutionTests
 {
     [Fact]
+    public void RequestApproval_is_rejected_before_start()
+    {
+        var execution = new Execution();
+
+        Assert.Throws<ExecutionDomainException>(execution.RequestApproval);
+        Assert.Equal(ExecutionState.Requested, execution.State);
+    }
+
+    [Fact]
     public void Approval_requires_an_actor_and_resumes_a_paused_execution()
     {
         var execution = new Execution();
