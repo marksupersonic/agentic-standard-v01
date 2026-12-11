@@ -2,7 +2,7 @@
 
 **Versión:** 0.1.0  
 **Fecha:** 2026-12-10  
-**Estado:** aprobado
+**Estado:** cierre pendiente de validación
 
 ## Quality gates
 
@@ -32,4 +32,4 @@
 
 ## Decisión
 
-El cierre histórico de la Fase 2 quedó integrado en el [PR #13](https://github.com/marksupersonic/agentic-standard-v01/pull/13). La verificación posterior identificó el criterio bloqueado arriba, que queda pendiente de validación.
+El [PR #13](https://github.com/marksupersonic/agentic-standard-v01/pull/13) registró el cierre original. La Fase 2 vuelve a estar en curso porque falta verificar que un agente inactivo quede excluido de la selección para ejecución. La evidencia de T007 se registrará en este reporte y en el [reporte de Agent Studio](../002-agent-studio/validation-report.md) antes del cierre de ambas fases.
