@@ -4,7 +4,7 @@
 
 - [x] T001 Obtener aprobación verificable de `spec.md` y del ADR-0007.
 - [x] T002 Crear ADR de runtime y modelo de ejecución.
-- [x] T003 Implementar estados, transiciones y errores de dominio. Evidencia: `dotnet test tests/MakBot.AgentStudio.Domain.Tests -m:1` con SDK .NET 11.0.100, seis casos aprobados. La aplicación deberá obtener la identidad humana del host autenticado al integrar las aprobaciones.
+- [x] T003 Implementar estados, transiciones y errores de dominio. [Evidencia de CA-04](validation-report.md#criterios-de-aceptación). La aplicación deberá obtener la identidad humana del host autenticado al integrar las aprobaciones.
 - [ ] T004 Implementar proyectos, ejecuciones, gates, aprobaciones y evidencias.
 - [ ] T005 Añadir pruebas unitarias de dominio.
 

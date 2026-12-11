@@ -60,16 +60,16 @@ Las transiciones inválidas deben rechazarse como errores de dominio.
 
 ## Criterios de aceptación
 
-- [ ] Se puede crear y consultar un proyecto.
-- [ ] Se puede crear una ejecución con un agente activo.
-- [ ] Se rechaza un agente inexistente o inactivo.
-- [ ] Las transiciones válidas funcionan y las inválidas fallan.
-- [ ] Un quality gate fallido bloquea la ejecución.
-- [ ] `AwaitingApproval` requiere una aprobación humana identificada.
-- [ ] Cancelar una ejecución conserva la evidencia.
-- [ ] Los logs resumidos excluyen secretos.
-- [ ] El runtime no permite auto-aprobación ni acceso a producción.
-- [ ] Existen pruebas de dominio, aplicación y API proporcionales.
+- [ ] CA-01 Se puede crear y consultar un proyecto.
+- [ ] CA-02 Se puede crear una ejecución con un agente activo.
+- [ ] CA-03 Se rechaza un agente inexistente o inactivo.
+- [x] CA-04 Las transiciones válidas funcionan y las inválidas fallan.
+- [ ] CA-05 Un quality gate fallido bloquea la ejecución.
+- [ ] CA-06 `AwaitingApproval` requiere una aprobación humana identificada.
+- [ ] CA-07 Cancelar una ejecución conserva la evidencia.
+- [ ] CA-08 Los logs resumidos excluyen secretos.
+- [ ] CA-09 El runtime no permite auto-aprobación ni acceso a producción.
+- [ ] CA-10 Existen pruebas de dominio, aplicación y API proporcionales.
 
 ## Riesgos
 

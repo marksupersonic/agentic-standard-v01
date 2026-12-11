@@ -31,3 +31,8 @@
 ## Resultado
 
 La estructura documental de Fase 1 fue validada reproduciblemente y aprobada mediante el PR #3. La fase queda cerrada como `0.1.0`.
+
+## Seguimiento de las fases 2 y 3
+
+- **Fase 2 — Agent Registry.** En curso hasta validar la exclusión de agentes inactivos mediante T007 de la spec 002. [Reporte del piloto](../specs/001-agent-registry/validation-report.md)
+- **Fase 3 — Agent Studio mínimo.** En curso. T003 tiene evidencia de transiciones. El reporte por criterio registra qué falta verificar antes de cerrar T013. [Reporte de Agent Studio](../specs/002-agent-studio/validation-report.md)
