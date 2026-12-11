@@ -89,4 +89,4 @@ El mecanismo concreto de autenticación se decidirá antes de exponer la API fue
 
 ## Aprobación
 
-La spec y el ADR-0007 fueron aprobados; la implementación puede comenzar respetando sus límites.
+La [revisión del PR #14](https://github.com/marksupersonic/agentic-standard-v01/pull/14#pullrequestreview-6289072100) aprobó esta spec y el ADR-0007 en el commit `f61d0b3`.

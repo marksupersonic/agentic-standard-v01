@@ -2,8 +2,8 @@
 
 ## Precondiciones
 
-- [ ] T001 Aprobar `spec.md` y resolver preguntas abiertas de stack.
-- [ ] T002 Registrar ADR del stack y persistencia del piloto.
+- [ ] T001 Aprobar `spec.md` y resolver preguntas abiertas de stack. Aprobación registrada en el [PR #4](https://github.com/marksupersonic/agentic-standard-v01/pull/4). Queda pendiente consolidar la decisión del stack.
+- [ ] T002 Registrar ADR del stack y persistencia del piloto. La persistencia está documentada en el [ADR-0006](../../docs/adr/ADR-0006-postgresql.md).
 
 ## Dominio y aplicación
 
