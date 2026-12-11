@@ -63,7 +63,7 @@ Las transiciones inválidas deben rechazarse como errores de dominio.
 - [ ] Se puede crear y consultar un proyecto.
 - [ ] Se puede crear una ejecución con un agente activo.
 - [ ] Se rechaza un agente inexistente o inactivo.
-- [ ] Las transiciones válidas funcionan y las inválidas fallan.
+- [x] Las transiciones válidas funcionan y las inválidas fallan.
 - [ ] Un quality gate fallido bloquea la ejecución.
 - [ ] `AwaitingApproval` requiere una aprobación humana identificada.
 - [ ] Cancelar una ejecución conserva la evidencia.
