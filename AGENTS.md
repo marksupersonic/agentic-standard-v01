@@ -11,6 +11,8 @@ Read `PLAN.md` and `.specify/memory/constitution.md` before changing project fil
 3. Record architectural decisions in `docs/adr/`.
 4. Make the smallest change in an isolated worktree when implementation begins.
 5. Run the applicable validation gates and record evidence.
+6. Al aprobar una especificación, actualiza su estado en `spec.md` y enlaza la evidencia verificable de aprobación humana para la revisión correspondiente.
+7. Antes de marcar una fase como completada en `PLAN.md`, verifica que `spec.md`, `tasks.md` y el reporte de validación reflejen el mismo estado de avance. Registra el resultado de cada criterio de aceptación y enlaza la evidencia de cualquier excepción aprobada.
 
 ## Safety boundaries
 
