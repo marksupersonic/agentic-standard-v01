@@ -46,15 +46,15 @@ Construir un registro mínimo de agentes que permita administrar su identidad, v
 
 ## Criterios de aceptación
 
-- [ ] Se puede crear un agente válido y recuperar su definición.
-- [ ] Un identificador duplicado produce un error de dominio verificable.
-- [ ] Se puede listar y consultar agentes sin exponer secretos.
-- [ ] Se puede actualizar sólo metadata autorizada.
-- [ ] Activar y desactivar cambia el estado y queda trazable.
-- [ ] Un agente inactivo no aparece como elegible para ejecución.
-- [ ] Las reglas de validación tienen pruebas unitarias.
-- [ ] La persistencia y el adaptador tienen pruebas de integración proporcionales.
-- [ ] La arquitectura mantiene las dependencias dirigidas hacia el dominio.
+- [x] CA-01 Se puede crear un agente válido y recuperar su definición.
+- [x] CA-02 Un identificador duplicado produce un error de dominio verificable.
+- [x] CA-03 Se puede listar y consultar agentes sin exponer secretos.
+- [x] CA-04 Se puede actualizar sólo metadata autorizada.
+- [x] CA-05 Activar y desactivar cambia el estado y queda trazable.
+- [ ] CA-06 Un agente inactivo no aparece como elegible para ejecución.
+- [x] CA-07 Las reglas de validación tienen pruebas unitarias.
+- [x] CA-08 La persistencia y el adaptador tienen pruebas de integración proporcionales.
+- [x] CA-09 La arquitectura mantiene las dependencias dirigidas hacia el dominio.
 
 ## Riesgos y preguntas abiertas
 

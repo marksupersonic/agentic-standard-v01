@@ -46,5 +46,7 @@ for adr in docs/adr/ADR-*.md; do
   }
 done
 
+command -v python3 >/dev/null || { echo "FAIL: se requiere Python 3 para validar la regla 7"; exit 1; }
+python3 scripts/validate-acceptance.py
 git diff --check
 echo "PASS: MakBot Agentic Standard documentary validation"

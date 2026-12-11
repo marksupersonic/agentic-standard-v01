@@ -1,0 +1,24 @@
+name: Documentación
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Instalar ripgrep
+        run: sudo apt-get update && sudo apt-get install -y ripgrep
+      - name: Validar documentos
+        run: bash scripts/validate-standard.sh
+      - name: Revisar el diff del PR
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: git diff --check "$BASE_SHA...$HEAD_SHA"

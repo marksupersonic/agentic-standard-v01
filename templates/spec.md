@@ -8,7 +8,7 @@
 
 ## Criterios de aceptación
 
-- [ ] <criterio verificable>
+- [ ] CA-01 <criterio verificable>
 
 ## Riesgos y preguntas abiertas
 
