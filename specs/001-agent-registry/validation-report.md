@@ -24,6 +24,7 @@
 | Listar y consultar sin secretos | PASS | API y repositorio; revisar contrato durante PR |
 | Actualizar metadata autorizada | PASS | `AgentRegistryServiceTests.Update_changes_authorized_metadata` |
 | Activar y desactivar con trazabilidad | PASS | Integración y `AgentRegistryServiceTests.Deactivate_returns_agent_to_inactive_state` |
+| Excluir agentes inactivos de la selección para ejecución | BLOCKED | El piloto registra el estado. La evidencia de selección queda pendiente de la integración con el catálogo activo de Agent Studio (T007 de la spec 002). |
 | No aceptar secretos en el registro | PASS | Contrato y modelo no incluyen credenciales |
 | Pruebas unitarias de reglas | PASS | 3 pruebas unitarias de dominio |
 | Persistencia y adaptadores | PASS | Migración y prueba de integración PostgreSQL |
@@ -31,4 +32,4 @@
 
 ## Decisión
 
-El núcleo del piloto es funcional, los gates pasan y la revisión humana fue aprobada mediante los PRs #11 y #12. La Fase 2 queda cerrada.
+El cierre histórico de la Fase 2 quedó integrado en el [PR #13](https://github.com/marksupersonic/agentic-standard-v01/pull/13). La verificación posterior identificó el criterio bloqueado arriba, que queda pendiente de validación.

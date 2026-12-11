@@ -1,7 +1,7 @@
 # Especificación: Agent Registry
 
 **ID:** 001  
-**Estado:** Propuesta  
+**Estado:** Aprobada
 **Versión:** 0.1.0
 
 ## Problema
@@ -65,4 +65,4 @@ Construir un registro mínimo de agentes que permita administrar su identidad, v
 
 ## Aprobación
 
-Requiere revisión y aprobación humana antes de generar implementación.
+La especificación fue aprobada y fusionada en el [PR #4](https://github.com/marksupersonic/agentic-standard-v01/pull/4). El [reporte de validación](validation-report.md) registra la evidencia y los pendientes.
